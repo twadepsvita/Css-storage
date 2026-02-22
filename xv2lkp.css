@@ -1,0 +1,62 @@
+ /* Custom FnP style to hide system messages by Dint3ern4 */
+
+main {
+	  margin-top: 50px !important;
+}
+
+#frameTabs {
+    display: none !important;
+}
+
+.panelV2, .panel__header, .panel__heading {
+	background: transparent !important;
+}
+
+#frame {
+	background: #262626 !important;
+}
+
+#frameFooter {
+	margin-top: 15px !important;
+}
+
+.top-nav {
+  background-color: #1e1e1e !important;
+  padding: 18px !important;
+}
+
+.top-nav a {
+  font-size: 17px !important;
+}
+
+.top-nav .top-nav__ratio-bar li a {
+	font-size: 16px !important;
+}
+
+.messages {
+  height: 1000px !important;
+  max-height: 1000px !important;
+}
+
+#chatbody li.sent a[href="/users/System"] + h4 {
+    display: none !important;
+}
+
+	
+#chatbody li.sent .system.text-bright.bot {
+display: none !important;
+}
+
+#chatbody li.sent {
+display: flow !important;
+margin-bottom:  15px  !important;
+}
+
+#chatbody li.sent .text-bright div {
+padding: 8px !important;
+}
+
+.torrent-card {
+	height: auto !important;
+	padding: 20px !important;
+}
